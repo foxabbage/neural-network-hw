@@ -212,3 +212,6 @@ hw1/data
 hw2/best_models
 hw2/best_models_cnn
 hw2/dataset
+
+hw3/models
+hw3/codes/VGG_BatchNorm/models
